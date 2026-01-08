@@ -1,0 +1,40 @@
+# Build
+/target/
+/build/
+/out/
+
+# Logs
+*.log
+logs/
+
+# IDE
+.idea/
+*.iml
+*.iws
+.classpath
+.project
+.settings/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env / secrets
+.env
+.env.*
+application-local.yml
+application-local.properties
+application-dev.yml
+application-dev.properties
+
+# Gradle
+.gradle/
+
+# Coverage
+coverage/
+*.exec
+
+# Temp
+*~
+*.swp
